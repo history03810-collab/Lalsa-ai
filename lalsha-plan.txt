@@ -1,0 +1,12 @@
+Lalsha AI Android Project
+
+Language: Hindi
+Voice: Male
+Platform: Android
+
+Planned features:
+1. Voice commands
+2. Open apps
+3. Back and Home control
+4. Voice recognition
+5. Personal voice assistant
